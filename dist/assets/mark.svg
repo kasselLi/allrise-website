@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 154" role="img" aria-label="ALLRISE">
+  <defs>
+    <linearGradient id="allrise" x1="0" y1="1" x2=".72" y2="0">
+      <stop stop-color="#7b32fc"/><stop offset=".35" stop-color="#316bff"/><stop offset=".72" stop-color="#06c5ff"/><stop offset="1" stop-color="#3bf6ff"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#allrise)" fill-rule="evenodd" d="M2 152 96 41H78L131 1V46H117L31 152H2Zm44 0 74-94h38c19 0 34 11 34 29 0 15-10 26-30 29l32 36h-32l-41-49h33c8 0 13-5 13-12s-5-12-14-12h-27l-29 36h20l13 15H86l-18 22Z"/>
+</svg>

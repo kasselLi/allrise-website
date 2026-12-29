@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="type" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#23dbff"/><stop offset=".58" stop-color="#4a82ff"/><stop offset="1" stop-color="#a474ff"/></linearGradient>
+    <radialGradient id="glow" cx="0" cy=".5" r=".76"><stop stop-color="#0c1b42"/><stop offset="1" stop-color="#01030d"/></radialGradient>
+    <linearGradient id="fade"><stop/><stop offset=".1" stop-color="#fff"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <mask id="edge"><rect width="700" height="610" x="500" y="10" fill="url(#fade)"/></mask>
+  </defs>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <image style="mix-blend-mode:lighten" xlink:href="dist/assets/astana.webp" x="516" y="58" width="664" height="532" mask="url(#edge)"/>
+  <image xlink:href="dist/assets/mark.svg" x="62" y="56" width="78" height="61"/>
+  <image xlink:href="dist/assets/word.svg" x="153" y="78" width="189" height="28"/>
+  <g font-family="Inter" font-size="74" font-weight="700" letter-spacing="-3.5" fill="#fff">
+    <text x="60" y="257" fill="url(#type)">IT-решения</text>
+    <text x="60" y="340">для бизнеса</text>
+    <text x="60" y="423">и дома</text>
+  </g>
+  <text x="63" y="545" fill="#c8d9f6" font-size="30" letter-spacing="-.5" font-family="Inter">Астана, Казахстан</text>
+</svg>

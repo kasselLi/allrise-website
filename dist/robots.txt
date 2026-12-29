@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://allrise.cheerythrush5.chatgpt.site/sitemap.xml
