@@ -136,7 +136,7 @@ function init() {
       }
       clear();
       const url = prepareLink(config,item?.name || '',popup ? selected() : [],field.value);
-      window.open(url,'_blank','noopener,noreferrer');
+      window.open('https://allrise.cheerythrush5.chatgpt.site/' + (document.documentElement.lang === 'kk' ? 'kk/' : '') + '#contacts','_blank','noopener,noreferrer');
     });
   }
 
